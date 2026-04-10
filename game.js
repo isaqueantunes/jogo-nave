@@ -45,8 +45,8 @@ document.addEventListener('DOMContentLoaded', function() {
     // 
     // Deixe como null para usar o desenho padrão
     
-    const PLAYER_IMAGE_PATH = "src/images/nave principal.png";  // Exemplo: "nave.png"
-    const ENEMY_IMAGE_PATH = "src/images/inimigo principal.png";    // Exemplo: "inimigo.png"
+    const PLAYER_IMAGE_PATH = "nave principal.png";  // Exemplo: "nave.png"
+    const ENEMY_IMAGE_PATH = "inimigo principal.png";    // Exemplo: "inimigo.png"
     
     const PLAYER_IMG_WIDTH = 50;
     const PLAYER_IMG_HEIGHT = 50;

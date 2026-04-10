@@ -1,36 +1,44 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-    <title>Star Wars - TIE Fighter Attack</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Star Wars — Jogo</title>
+    <link rel="stylesheet" href="style2.css">
+    <style>
+      #btn-voltar {
+        position: fixed;
+        top: 14px;
+        left: 14px;
+        z-index: 50;
+        background: transparent;
+        border: 1px solid rgba(255, 215, 0, 0.3);
+        color: rgba(255, 215, 0, 0.5);
+        font-family: 'Courier New', monospace;
+        font-size: 0.65rem;
+        letter-spacing: 2px;
+        padding: 6px 13px;
+        cursor: pointer;
+        transition: 0.3s;
+        border-radius: 2px;
+        text-decoration: none;
+        display: inline-block;
+      }
+      #btn-voltar:hover {
+        border-color: rgba(255, 215, 0, 0.85);
+        color: rgba(255, 215, 0, 0.95);
+        background: rgba(255, 215, 0, 0.07);
+      }
+    </style>
 </head>
 <body>
-<div class="game-container">
-    <canvas id="gameCanvas" width="800" height="600"></canvas>
-    <div class="hud">
-        <div class="score-box">IMPERIAL SCORE: <span id="scoreValue">0</span></div>
-        <div class="lives-box">TIE FIGHTERS: <span id="livesValue">⚡⚡⚡</span></div>
-    </div>
-    <div class="controls-info">
-         MOVER: WASD ou SETAS | DISPARAR: ESPAÇO ou CLICK | FORÇA DO IMPÉRIO
-    </div>
-    <div id="overlayMenu" class="overlay">
-        <div class="title">✦ STAR WARS ✦</div>
-        <div class="subtitle">TIE FIGHTER ATTACK</div>
-        <button class="btn-start" id="startButton">INICIAR MISSÃO</button>
-        <div class="star-wars-quote">"Que a Força esteja com você!"</div>
-    </div>
-</div>
 
-<!-- Elemento de áudio oculto -->
-<audio id="starWarsTheme" loop preload="auto">
-    <source src="audio/star-wars-theme.mp3" type="audio/mpeg">
-    <source src="audio/star-wars-theme.ogg" type="audio/ogg">
-    Seu navegador não suporta áudio HTML5.
-</audio>
+    <a id="btn-voltar" href="../starwars/main.html">← VOLTAR</a>
 
-<script src="game.js"></script>
+    <div class="container">
+        <button id="btnJogo" class="botao-amarelo">Experimente nosso jogo</button>
+    </div>
+
+    <script src="script2.js"></script>
 </body>
 </html>
